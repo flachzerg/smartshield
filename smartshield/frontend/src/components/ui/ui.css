@@ -1,0 +1,212 @@
+/* Unified shadcn/ui-aligned component primitives (data-slot / data-variant / data-size) */
+
+.ui-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  height: var(--control-md);
+  padding: 0 var(--space-3);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line-strong);
+  background: var(--panel);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  box-shadow: var(--shadow-xs);
+  transition:
+    background-color var(--ease-fast),
+    border-color var(--ease-fast),
+    color var(--ease-fast),
+    box-shadow var(--ease-fast);
+}
+
+.ui-btn:hover:enabled {
+  background: var(--surface-hover);
+  border-color: #b7b1a3;
+}
+
+.ui-btn:focus-visible {
+  outline: none;
+  box-shadow: var(--ring-focus);
+}
+
+.ui-btn[data-size="sm"] {
+  height: var(--control-sm);
+  padding: 0 10px;
+  font-size: 12px;
+  border-radius: var(--radius-sm);
+}
+
+.ui-btn[data-size="lg"] {
+  height: var(--control-lg);
+  padding: 0 var(--space-4);
+  font-size: 13.5px;
+}
+
+.ui-btn[data-size="icon"] {
+  width: var(--control-sm);
+  height: var(--control-sm);
+  padding: 0;
+  border-radius: var(--radius-sm);
+}
+
+.ui-btn[data-variant="default"] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.ui-btn[data-variant="default"]:hover:enabled {
+  background: #2b2b29;
+  border-color: #2b2b29;
+}
+
+.ui-btn[data-variant="secondary"] {
+  background: var(--bg);
+  border-color: var(--line);
+  color: var(--ink);
+  box-shadow: none;
+}
+
+.ui-btn[data-variant="secondary"]:hover:enabled {
+  background: var(--sidebar);
+  border-color: var(--line-strong);
+}
+
+.ui-btn[data-variant="ghost"] {
+  background: transparent;
+  border-color: transparent;
+  color: var(--muted);
+  box-shadow: none;
+}
+
+.ui-btn[data-variant="ghost"]:hover:enabled {
+  background: var(--surface-hover);
+  color: var(--ink);
+}
+
+.ui-btn[data-variant="destructive"] {
+  background: var(--danger);
+  border-color: var(--danger);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.ui-btn[data-variant="destructive"]:hover:enabled {
+  background: #a82222;
+  border-color: #a82222;
+}
+
+.ui-btn[data-variant="amber"] {
+  background: var(--amber-soft);
+  border-color: var(--amber-line);
+  color: var(--amber);
+  font-weight: 550;
+  box-shadow: none;
+}
+
+.ui-btn[data-variant="amber"]:hover:enabled {
+  background: #fceec7;
+  border-color: #dfb86b;
+}
+
+/* Badges */
+.ui-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px var(--space-2);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 11.5px;
+  font-weight: 550;
+  line-height: 1.45;
+  white-space: nowrap;
+}
+
+.ui-badge[data-variant="default"] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #ffffff;
+}
+
+.ui-badge[data-variant="outline"] {
+  background: var(--panel);
+  border-color: var(--line-strong);
+  color: var(--muted);
+}
+
+.ui-badge[data-variant="danger"] {
+  background: var(--danger-soft);
+  border-color: var(--danger-line);
+  color: var(--danger);
+}
+
+.ui-badge[data-variant="good"] {
+  background: var(--good-soft);
+  border-color: var(--good-line);
+  color: var(--good);
+}
+
+.ui-badge[data-variant="amber"] {
+  background: var(--amber-soft);
+  border-color: var(--amber-line);
+  color: var(--amber);
+}
+
+.ui-badge[data-variant="cite"] {
+  background: var(--accent-soft);
+  border-color: var(--accent-line);
+  color: var(--accent);
+}
+
+/* Cards */
+.ui-card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xs);
+  min-width: 0;
+}
+
+.ui-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--line);
+}
+
+.ui-card-title {
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+.ui-card-content {
+  padding: var(--space-4);
+}
+
+/* Separator */
+.ui-separator {
+  background: var(--line);
+  flex-shrink: 0;
+}
+
+.ui-separator[data-orientation="horizontal"] {
+  height: 1px;
+  width: 100%;
+}
+
+.ui-separator[data-orientation="vertical"] {
+  width: 1px;
+  height: 14px;
+}

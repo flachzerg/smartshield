@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+tmp/
+.env
+.env.*
+!.env.example
+/data/dcic2023/
+smartshield/backend/data/
+smartshield/backend/state/
+node_modules/
+smartshield/frontend/dist/

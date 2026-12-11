@@ -1,0 +1,25 @@
+[project]
+name = "smartshield-backend"
+version = "0.1.0"
+description = "Reproducible DCIC account risk scoring for the SmartShield course demo"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "fastapi==0.141.1",
+    "lightgbm>=4.4,<5",
+    "numpy>=1.26,<3",
+    "pandas>=2.2,<4",
+    "pyarrow>=16",
+    "pydantic==2.13.5",
+    "scikit-learn>=1.4,<2",
+    "shap>=0.47,<1",
+    "uvicorn==0.52.4",
+]
+
+[project.optional-dependencies]
+online = ["openai==3.22.1"]
+
+[dependency-groups]
+dev = ["httpx==0.28.1"]
+
+[tool.uv]
+package = false
